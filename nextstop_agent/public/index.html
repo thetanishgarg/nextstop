@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusGPT - Voice Travel Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="header-controls">
+                <select id="language-select" class="lang-select">
+                    <option value="">Auto Detect 🌐</option>
+                    <option value="en-IN">English 🇺🇸</option>
+                    <option value="hi-IN">Hindi 🇮🇳</option>
+                    <option value="pa-IN">Punjabi 🇮🇳</option>
+                    <option value="bn-IN">Bengali 🇮🇳</option>
+                    <option value="mr-IN">Marathi 🇮🇳</option>
+                    <option value="es-ES">Spanish 🇪🇸</option>
+                </select>
+                <div class="status-badge" id="connection-status">
+                    <span class="dot"></span> Online
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Area -->
+        <main class="chat-container" id="chat-container">
+            <div class="message bot-message">
+                <div class="avatar">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div class="message-content">
+                    <p>Hello! 👋 I'm BusGPT, your intelligent travel assistant.</p>
+                    <p>You can speak to me to check buses, book tickets, or track trips. Try saying <em>"Book a bus from Delhi to Mumbai"</em>.</p>
+                </div>
+            </div>
+            <!-- Messages will be injected here -->
+        </main>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <div class="controls">
+                <button id="voice-btn" class="voice-btn" title="Hold to Speak">
+                    <i class="fa-solid fa-microphone"></i>
+                    <div class="pulse-ring"></div>
+                </button>
+            </div>
+            
+            <form id="chat-form" class="chat-form">
+                <input type="text" id="user-input" placeholder="Type or speak a message..." autocomplete="off">
+                <button type="submit" class="send-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

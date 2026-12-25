@@ -1,0 +1,26 @@
+{
+  "name": "nextstop-agent",
+  "version": "1.0.0",
+  "description": "BusGPT - MCP-enabled intelligent bus travel assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "qrcode": "^1.5.3",
+    "uuid": "^9.0.0"
+  },
+  "keywords": [
+    "bus",
+    "travel",
+    "assistant",
+    "mcp",
+    "nlp"
+  ],
+  "author": "",
+  "license": "MIT"
+}

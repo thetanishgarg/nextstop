@@ -1,0 +1,123 @@
+{
+  "login": {
+    "title": "वापसी पर स्वागत है",
+    "subtitle": "अपने खाते में लॉग इन करें",
+    "mobile_placeholder": "मोबाइल नंबर",
+    "get_otp": "ओटीपी प्राप्त करें",
+    "verify_otp": "ओटीपी सत्यापित करें",
+    "otp_placeholder": "ओटीपी दर्ज करें",
+    "resend_otp": "ओटीपी पुनः भेजें",
+    "language_select": "भाषा चुनें"
+  },
+  "home": {
+    "greeting": "सत श्री अकाल",
+    "search_placeholder": "आप कहाँ जाना चाहते हैं?",
+    "recent_routes": "हाल के रूट",
+    "live_tracking": "लाइव ट्रैकिंग",
+    "book_ticket": "टिकट बुक करें",
+    "getting_location": "स्थान प्राप्त हो रहा है...",
+    "current_location": "वर्तमान स्थान",
+    "from_label": "से",
+    "pickup_stop_placeholder": "पिकअप स्टॉप",
+    "to_label": "तक",
+    "drop_stop_placeholder": "ड्रॉप स्टॉप",
+    "search_button": "बसें खोजें",
+    "search": {
+        "missing_fields_alert": "कृपया स्रोत और गंतव्य दोनों दर्ज करें",
+        "no_buses_found_title": "कोई बस नहीं मिली",
+        "no_buses_found_message": "इन स्टॉपों के बीच कोई बस नहीं मिली। अन्य स्टॉप आज़माएं।",
+        "failed_message": "बसें खोजने में विफल। कृपया पुन: प्रयास करें।",
+        "found": "मिलीं",
+        "try_stops_hint": "उदाहरण: 'लुधियाना' या 'मोगा'"
+    },
+    "nearby": {
+        "title": "आसपास की बसें",
+        "subtitle": "आपके क्षेत्र में सक्रिय बसें"
+    },
+    "bus_card": {
+        "view_details": "विवरण देखें",
+        "book_ticket": "टिकट बुक करें",
+        "track_bus": "बस ट्रैक करें",
+        "current": "वर्तमान:",
+        "next": "अगला:",
+        "speed": "गति:",
+        "stopped": "रुकी हुई"
+    },
+    "quick_actions": {
+        "title": "त्वरित कार्रवाई",
+        "search_routes": "रूट खोजें",
+        "live_map": "लाइव मैप"
+    },
+    "live_map": {
+        "title": "लाइव मैप",
+        "live": "लाइव",
+        "active_buses": "सक्रिय बसें",
+        "active_buses_count": "{{count}} सक्रिय बसें • हर 5 सेकंड अपडेट",
+        "loading": "बसें लोड हो रही हैं...",
+        "route": "रूट",
+        "speed": "गति",
+        "load": "भार",
+        "moving": "चल रही है",
+        "stopped": "रुकी हुई",
+        "load_low": "कम",
+        "load_medium": "मध्यम",
+        "load_high": "अधिक"
+    }
+  },
+  "tabs": {
+    "home": "होम",
+    "tickets": "टिकट",
+    "profile": "प्रोफ़ाइल"
+  },
+  "profile": {
+    "title": "मेरी प्रोफ़ाइल",
+    "language_preference": "भाषा वरीयता",
+    "help_support": "सहायता और समर्थन",
+    "logout": "लॉग आउट",
+    "save": "परिवर्तन सहेजें",
+    "women_helpline": {
+      "title": "महिला हेल्पलाइन",
+      "description": "संकट में महिलाओं के लिए 24/7 आपातकालीन हेल्पलाइन। तुरंत सहायता के लिए कॉल करें।",
+      "call": "अभी कॉल करें",
+      "note": "मुफ्त सेवा • 24 घंटे उपलब्ध • पूरे भारत में"
+    }
+  },
+  "tickets": {
+    "title": "मेरे टिकट",
+    "tickets_booked": "{{count}} टिकट बुक किए",
+    "ticket_booked_singular": "{{count}} टिकट बुक किया",
+    "no_tickets": "अभी कोई टिकट नहीं",
+    "no_tickets_subtitle": "अपनी पहली बस टिकट बुक करें और इसे यहां देखें",
+    "search_buses": "बस खोजें",
+    "ticket_id": "टिकट आईडी",
+    "from": "से",
+    "to": "तक",
+    "travel_date": "यात्रा तिथि",
+    "seats": "सीटें",
+    "amount": "राशि",
+    "qr_hint": "बड़ा करने के लिए QR पर टैप करें • कंडक्टर को दिखाएं",
+    "qr_not_available": "QR कोड उपलब्ध नहीं है",
+    "booked_on": "बुक किया",
+    "qr_modal_title": "टिकट QR कोड",
+    "qr_modal_hint": "सत्यापन के लिए कंडक्टर को यह QR दिखाएं",
+    "close": "बंद करें",
+    "past_tickets": "पुराने टिकट",
+    "upcoming_tickets": "आगामी टिकट"
+  },
+  "app_info": {
+    "title": "Next Stop",
+    "description": "Smart India Hackathon 2024 के लिए रियल-टाइम बस ट्रैकिंग सिस्टम",
+    "feature_1": "बसों को रियल-टाइम ट्रैक करें",
+    "feature_2": "रूट और स्टॉप खोजें",
+    "feature_3": "यात्री लोड देखें",
+    "feature_4": "लाइव लोकेशन अपडेट"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया",
+    "success": "सफल",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "back": "वापस"
+  }
+}

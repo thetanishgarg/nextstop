@@ -1,0 +1,123 @@
+{
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Login to your account",
+    "mobile_placeholder": "Mobile Number",
+    "get_otp": "Get OTP",
+    "verify_otp": "Verify OTP",
+    "otp_placeholder": "Enter OTP",
+    "resend_otp": "Resend OTP",
+    "language_select": "Select Language"
+  },
+  "home": {
+    "greeting": "Sat Sri Akal",
+    "search_placeholder": "Where do you want to go?",
+    "recent_routes": "Recent Routes",
+    "live_tracking": "Live Tracking",
+    "book_ticket": "Book Ticket",
+    "getting_location": "Getting location...",
+    "current_location": "Current Location",
+    "from_label": "From",
+    "pickup_stop_placeholder": "Pickup stop",
+    "to_label": "To",
+    "drop_stop_placeholder": "Drop-off stop",
+    "search_button": "Search Buses",
+    "search": {
+        "missing_fields_alert": "Please enter both source and destination",
+        "no_buses_found_title": "No Buses Found",
+        "no_buses_found_message": "No buses found between these stops. Try different stops.",
+        "failed_message": "Failed to search buses. Please try again.",
+        "found": "Buses Found",
+        "try_stops_hint": "Try stops like \"Ludhiana\" or \"Moga\""
+    },
+    "nearby": {
+        "title": "Nearby Buses",
+        "subtitle": "Active buses in your area"
+    },
+    "bus_card": {
+        "view_details": "View Details",
+        "book_ticket": "Book Ticket",
+        "track_bus": "Track Bus",
+        "current": "Current:",
+        "next": "Next:",
+        "speed": "Speed:",
+        "stopped": "Stopped"
+    },
+    "quick_actions": {
+        "title": "Quick Actions",
+        "search_routes": "Search Routes",
+        "live_map": "Live Map"
+    },
+    "live_map": {
+        "title": "Live Map",
+        "live": "LIVE",
+        "active_buses": "Active buses",
+        "active_buses_count": "{{count}} active buses • Updates every 5s",
+        "loading": "Loading buses...",
+        "route": "Route",
+        "speed": "Speed",
+        "load": "Load",
+        "moving": "Moving",
+        "stopped": "Stopped",
+        "load_low": "Low",
+        "load_medium": "Medium",
+        "load_high": "High"
+    }
+  },
+  "tabs": {
+    "home": "Home",
+    "tickets": "Tickets",
+    "profile": "Profile"
+  },
+  "profile": {
+    "title": "My Profile",
+    "language_preference": "Language Preference",
+    "help_support": "Help & Support",
+    "logout": "Logout",
+    "save": "Save Changes",
+    "women_helpline": {
+      "title": "Women Helpline",
+      "description": "24/7 emergency helpline for women in distress. Call for immediate assistance.",
+      "call": "Call Now",
+      "note": "Free service • Available 24 hours • Across India"
+    }
+  },
+  "tickets": {
+    "title": "My Tickets",
+    "tickets_booked": "{{count}} tickets booked",
+    "ticket_booked_singular": "{{count}} ticket booked",
+    "no_tickets": "No Tickets Yet",
+    "no_tickets_subtitle": "Book your first bus ticket to see it here",
+    "search_buses": "Search Buses",
+    "ticket_id": "Ticket ID",
+    "from": "From",
+    "to": "To",
+    "travel_date": "Travel Date",
+    "seats": "Seats",
+    "amount": "Amount",
+    "qr_hint": "Tap QR to enlarge • Show to conductor",
+    "qr_not_available": "QR code not available",
+    "booked_on": "Booked on",
+    "qr_modal_title": "Ticket QR Code",
+    "qr_modal_hint": "Show this QR to the conductor for verification",
+    "close": "Close",
+    "past_tickets": "Past Tickets",
+    "upcoming_tickets": "Upcoming Tickets"
+  },
+  "app_info": {
+    "title": "Next Stop",
+    "description": "Real-time bus tracking system for Smart India Hackathon 2024",
+    "feature_1": "Track buses in real-time",
+    "feature_2": "Search routes and stops",
+    "feature_3": "View passenger load",
+    "feature_4": "Live location updates"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back"
+  }
+}

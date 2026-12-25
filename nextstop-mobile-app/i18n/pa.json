@@ -1,0 +1,123 @@
+{
+  "login": {
+    "title": "ਜੀ ਆਇਆਂ ਨੂੰ",
+    "subtitle": "ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਲੌਗਇਨ ਕਰੋ",
+    "mobile_placeholder": "ਮੋਬਾਈਲ ਨੰਬਰ",
+    "get_otp": "ਓ.ਟੀ.ਪੀ ਪ੍ਰਾਪਤ ਕਰੋ",
+    "verify_otp": "ਓ.ਟੀ.ਪੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+    "otp_placeholder": "ਓ.ਟੀ.ਪੀ ਦਰਜ ਕਰੋ",
+    "resend_otp": "ਓ.ਟੀ.ਪੀ ਦੁਬਾਰਾ ਭੇਜੋ",
+    "language_select": "ਭਾਸ਼ਾ ਚੁਣੋ"
+  },
+  "home": {
+    "greeting": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
+    "search_placeholder": "ਤੁਸੀਂ ਕਿੱਥੇ ਜਾਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
+    "recent_routes": "ਹਾਲੀਆ ਰੂਟ",
+    "live_tracking": "ਲਾਈਵ ਟ੍ਰੈਕਿੰਗ",
+    "book_ticket": "ਟਿਕਟ ਬੁੱਕ ਕਰੋ",
+    "getting_location": "ਸਥਾਨ ਲਿਆ ਜਾ ਰਿਹਾ ਹੈ...",
+    "current_location": "ਮੌਜੂਦਾ ਸਥਾਨ",
+    "from_label": "ਤੋਂ",
+    "pickup_stop_placeholder": "ਚੜ੍ਹਨ ਵਾਲਾ ਅੱਡਾ",
+    "to_label": "ਤੱਕ",
+    "drop_stop_placeholder": "ਉਤਰਨ ਵਾਲਾ ਅੱਡਾ",
+    "search_button": "ਬੱਸਾਂ ਲੱਭੋ",
+    "search": {
+        "missing_fields_alert": "ਕਿਰਪਾ ਕਰਕੇ ਸ਼ੁਰੂਆਤੀ ਅਤੇ ਆਖਰੀ ਅੱਡਾ ਭਰੋ",
+        "no_buses_found_title": "ਕੋਈ ਬੱਸ ਨਹੀਂ ਮਿਲੀ",
+        "no_buses_found_message": "ਇਨ੍ਹਾਂ ਅੱਡਿਆਂ ਵਿਚਕਾਰ ਕੋਈ ਬੱਸ ਨਹੀਂ ਮਿਲੀ।",
+        "failed_message": "ਬੱਸਾਂ ਲੱਭਣ ਵਿੱਚ ਅਸਫਲ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+        "found": "ਮਿਲੀਆਂ",
+        "try_stops_hint": "ਉਦਾਹਰਣ: 'ਲੁਧਿਆਣਾ' ਜਾਂ 'ਮੋਗਾ'"
+    },
+    "nearby": {
+        "title": "ਨੇੜਲੀਆਂ ਬੱਸਾਂ",
+        "subtitle": "ਤੁਹਾਡੇ ਇਲਾਕੇ ਵਿੱਚ ਸਰਗਰਮ ਬੱਸਾਂ"
+    },
+    "bus_card": {
+        "view_details": "ਵੇਰਵੇ ਦੇਖੋ",
+        "book_ticket": "ਟਿਕਟ ਬੁੱਕ ਕਰੋ",
+        "track_bus": "ਬੱਸ ਟ੍ਰੈਕ ਕਰੋ",
+        "current": "ਮੌਜੂਦਾ:",
+        "next": "ਅਗਲਾ:",
+        "speed": "ਗਤੀ:",
+        "stopped": "ਰੁਕੀ ਹੋਈ"
+    },
+    "quick_actions": {
+        "title": "ਛੇਤੀ ਕਾਰਵਾਈ",
+        "search_routes": "ਰੂਟ ਲੱਭੋ",
+        "live_map": "ਲਾਈਵ ਨਕਸ਼ਾ"
+    },
+    "live_map": {
+        "title": "ਲਾਈਵ ਨਕਸ਼ਾ",
+        "live": "ਲਾਈਵ",
+        "active_buses": "ਸਰਗਰਮ ਬੱਸਾਂ",
+        "active_buses_count": "{{count}} ਸਰਗਰਮ ਬੱਸਾਂ • ਹਰ 5 ਸਕਿੰਟ ਅੱਪਡੇਟ",
+        "loading": "ਬੱਸਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ...",
+        "route": "ਰੂਟ",
+        "speed": "ਗਤੀ",
+        "load": "ਭਾਰ",
+        "moving": "ਚੱਲ ਰਹੀ ਹੈ",
+        "stopped": "ਰੁਕੀ ਹੋਈ",
+        "load_low": "ਘੱਟ",
+        "load_medium": "ਮੱਧਮ",
+        "load_high": "ਵੱਧ"
+    }
+  },
+  "tabs": {
+    "home": "ਹੋਮ",
+    "tickets": "ਟਿਕਟਾਂ",
+    "profile": "ਪ੍ਰੋਫਾਈਲ"
+  },
+  "profile": {
+    "title": "ਮੇਰੀ ਪ੍ਰੋਫਾਈਲ",
+    "language_preference": "ਭਾਸ਼ਾ ਪਸੰਦ",
+    "help_support": "ਮਦਦ ਅਤੇ ਸਹਾਇਤਾ",
+    "logout": "ਲੌਗ ਆਉਟ",
+    "save": "ਬਦਲਾਵ ਸੰਭਾਲੋ",
+    "women_helpline": {
+      "title": "ਔਰਤਾਂ ਹੈਲਪਲਾਈਨ",
+      "description": "ਮੁਸ਼ਕਲ ਵਿੱਚ ਔਰਤਾਂ ਲਈ 24/7 ਐਮਰਜੈਂਸੀ ਹੈਲਪਲਾਈਨ। ਤੁਰੰਤ ਮਦਦ ਲਈ ਕਾਲ ਕਰੋ।",
+      "call": "ਹੁਣੇ ਕਾਲ ਕਰੋ",
+      "note": "ਮੁਫ਼ਤ ਸੇਵਾ • 24 ਘੰਟੇ ਉਪਲਬਧ • ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ"
+    }
+  },
+  "tickets": {
+    "title": "ਮੇਰੀਆਂ ਟਿਕਟਾਂ",
+    "tickets_booked": "{{count}} ਟਿਕਟਾਂ ਬੁੱਕ ਕੀਤੀਆਂ",
+    "ticket_booked_singular": "{{count}} ਟਿਕਟ ਬੁੱਕ ਕੀਤੀ",
+    "no_tickets": "ਅਜੇ ਕੋਈ ਟਿਕਟ ਨਹੀਂ",
+    "no_tickets_subtitle": "ਆਪਣੀ ਪਹਿਲੀ ਬੱਸ ਟਿਕਟ ਬੁੱਕ ਕਰੋ ਅਤੇ ਇੱਥੇ ਦੇਖੋ",
+    "search_buses": "ਬੱਸਾਂ ਲੱਭੋ",
+    "ticket_id": "ਟਿਕਟ ਆਈਡੀ",
+    "from": "ਤੋਂ",
+    "to": "ਤੱਕ",
+    "travel_date": "ਸਫ਼ਰ ਦੀ ਤਾਰੀਖ",
+    "seats": "ਸੀਟਾਂ",
+    "amount": "ਰਕਮ",
+    "qr_hint": "ਵੱਡਾ ਕਰਨ ਲਈ QR ਤੇ ਟੈਪ ਕਰੋ • ਕੰਡਕਟਰ ਨੂੰ ਦਿਖਾਓ",
+    "qr_not_available": "QR ਕੋਡ ਉਪਲਬਧ ਨਹੀਂ",
+    "booked_on": "ਬੁੱਕ ਕੀਤੀ",
+    "qr_modal_title": "ਟਿਕਟ QR ਕੋਡ",
+    "qr_modal_hint": "ਤਸਦੀਕ ਲਈ ਕੰਡਕਟਰ ਨੂੰ ਇਹ QR ਦਿਖਾਓ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "past_tickets": "ਪੁਰਾਣੀਆਂ ਟਿਕਟਾਂ",
+    "upcoming_tickets": "ਆਉਣ ਵਾਲੀਆਂ ਟਿਕਟਾਂ"
+  },
+  "app_info": {
+    "title": "Next Stop",
+    "description": "Smart India Hackathon 2024 ਲਈ ਰੀਅਲ-ਟਾਈਮ ਬੱਸ ਟ੍ਰੈਕਿੰਗ ਸਿਸਟਮ",
+    "feature_1": "ਬੱਸਾਂ ਨੂੰ ਰੀਅਲ-ਟਾਈਮ ਟ੍ਰੈਕ ਕਰੋ",
+    "feature_2": "ਰੂਟ ਅਤੇ ਸਟਾਪ ਲੱਭੋ",
+    "feature_3": "ਯਾਤਰੀ ਲੋਡ ਦੇਖੋ",
+    "feature_4": "ਲਾਈਵ ਲੋਕੇਸ਼ਨ ਅਪਡੇਟ"
+  },
+  "common": {
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "error": "ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ",
+    "success": "ਸਫਲ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "confirm": "ਪੁਸ਼ਟੀ ਕਰੋ",
+    "back": "ਪਿੱਛੇ"
+  }
+}
